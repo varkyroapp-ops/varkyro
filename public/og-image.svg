@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0B0C0F"/>
+  <!-- Subtle architectural grid -->
+  <g opacity="0.14" stroke="#3F4451" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="1080" y1="0" x2="1080" y2="630"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="490" x2="1200" y2="490"/>
+  </g>
+  <!-- Logo lockup -->
+  <rect x="120" y="180" width="76" height="76" rx="20" fill="#161920" stroke="#2A2F3A" stroke-width="1.5"/>
+  <path d="M138 199H148.5L160.8 232.5H151.6L138 199Z" fill="#FFFFFF"/>
+  <path d="M178 199H167.5L158.2 224.2L162.8 235L178 199Z" fill="#10B981"/>
+  <path d="M157.8 225.2L168 200" stroke="#D1FAE5" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="218" y="232" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.04em">varkyro</text>
+  <!-- Hero Headline -->
+  <text x="120" y="340" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="68" font-weight="700" letter-spacing="-0.03em">Showcase your site,</text>
+  <text x="120" y="420" fill="#717786" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="68" font-weight="700" letter-spacing="-0.03em">ready to share.</text>
+  <text x="120" y="545" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="22">varkyro.online · Verified live web gallery</text>
+</svg>

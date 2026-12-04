@@ -1,0 +1,902 @@
+{
+  "users": [],
+  "sites": [
+    {
+      "id": "site_treasure",
+      "slug": "treasure-finance",
+      "domain": "treasure.finance",
+      "url": "https://treasure.finance",
+      "title": "Treasure — Modern Treasury Management",
+      "description": "Real-time corporate liquidity dashboard and treasury operations landing experience.",
+      "designAnalysis": "A crisp Swiss grid pairs stark dark typography with a live liquidity curve card. Hairline 1px borders isolate metric blocks without heavy drop shadows, letting the emerald delta indicator anchor the eye.",
+      "promptPreview": "Design a minimalist fintech treasury landing page on an off-white canvas (#FAFAFA) with bold geometric headline typography, a right-aligned liquidity sparkline card, and 4 hairline feature cards underneath.",
+      "faviconUrl": "/api/preview/icon-treasure.svg",
+      "screenshotUrl": "/src/assets/images/site_fintech_landing_1796391174197.jpg",
+      "pageType": "Landing page",
+      "category": "Landing page",
+      "style": "Minimal",
+      "industry": "Fintech",
+      "colors": [
+        "Alabaster",
+        "Emerald"
+      ],
+      "stack": [
+        "Next.js",
+        "Tailwind"
+      ],
+      "country": "United States",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_treasure",
+      "verificationMethod": "meta",
+      "verificationStartedAt": 1795354800102,
+      "verificationLastCheckedAt": 1795354800102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Treasure — Home",
+          "description": "Primary showcase landing layout for treasure.finance.",
+          "screenshotUrl": "/src/assets/images/site_fintech_landing_1796391174197.jpg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Treasure — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/treasure-finance-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Treasure — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/treasure-finance-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Treasure — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/treasure-finance-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Treasure — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/treasure-finance-about.svg"
+        }
+      ],
+      "views": 412,
+      "views14d": 318,
+      "copies": 46,
+      "copies14d": 120,
+      "createdAt": 1795354800102,
+      "verifiedAt": 1795354800102,
+      "isSeed": true
+    },
+    {
+      "id": "site_cloudpulse",
+      "slug": "cloudpulse-dev",
+      "domain": "cloudpulse.dev",
+      "url": "https://cloudpulse.dev",
+      "title": "CloudPulse — Cluster Observability",
+      "description": "High-density dark telemetry workspace for global API latency and cluster throughput.",
+      "designAnalysis": "Built on a deep obsidian #0B0D12 surface with tabular monospace numerals. Amber and emerald sparklines communicate cluster health at a glance while keeping sidebar chrome restrained.",
+      "promptPreview": "Create a dark-mode developer observability dashboard using #0B0D12 background, 1px #1F242D card borders, tabular monospace KPI tiles, and multi-series latency area charts.",
+      "faviconUrl": "/api/preview/icon-cloudpulse.svg",
+      "screenshotUrl": "/src/assets/images/site_ai_workspace_1796391178419.jpg",
+      "pageType": "Dashboard",
+      "category": "Navigation",
+      "style": "Dark mode",
+      "industry": "Developer Tools",
+      "colors": [
+        "Obsidian",
+        "Emerald"
+      ],
+      "stack": [
+        "React",
+        "Tailwind"
+      ],
+      "country": "Germany",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_cloudpulse",
+      "verificationMethod": "dns",
+      "verificationStartedAt": 1795527600102,
+      "verificationLastCheckedAt": 1795527600102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "CloudPulse — Home",
+          "description": "Primary showcase landing layout for cloudpulse.dev.",
+          "screenshotUrl": "/src/assets/images/site_ai_workspace_1796391178419.jpg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "CloudPulse — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/cloudpulse-dev-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "CloudPulse — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/cloudpulse-dev-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "CloudPulse — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/cloudpulse-dev-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "CloudPulse — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/cloudpulse-dev-about.svg"
+        }
+      ],
+      "views": 538,
+      "views14d": 410,
+      "copies": 61,
+      "copies14d": 148,
+      "createdAt": 1795527600102,
+      "verifiedAt": 1795527600102,
+      "isSeed": true
+    },
+    {
+      "id": "site_architectura",
+      "slug": "architectura-studio",
+      "domain": "architectura.studio",
+      "url": "https://architectura.studio",
+      "title": "Architectura — Spatial Practice",
+      "description": "Warm limestone architectural portfolio highlighting residential pavilions and monographs.",
+      "designAnalysis": "Uses generous architectural margins and 1px hairline column dividers on warm stone surfaces. Photography takes full visual priority with quiet numbered project captions.",
+      "promptPreview": "Build an architectural portfolio on a warm stone #F3F1EC background with crisp serif display headings, two-column asymmetric photography, and hairline grid rules.",
+      "faviconUrl": "/api/preview/icon-architectura.svg",
+      "screenshotUrl": "/src/assets/images/site_architect_studio_1796391176077.jpg",
+      "pageType": "Portfolio",
+      "category": "Landing page",
+      "style": "Editorial",
+      "industry": "Architecture",
+      "colors": [
+        "Stone",
+        "Monochrome"
+      ],
+      "stack": [
+        "Astro",
+        "Tailwind"
+      ],
+      "country": "Switzerland",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_architectura",
+      "verificationMethod": "file",
+      "verificationStartedAt": 1795614000102,
+      "verificationLastCheckedAt": 1795614000102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Architectura — Home",
+          "description": "Primary showcase landing layout for architectura.studio.",
+          "screenshotUrl": "/src/assets/images/site_architect_studio_1796391176077.jpg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Architectura — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/architectura-studio-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Architectura — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/architectura-studio-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Architectura — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/architectura-studio-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Architectura — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/architectura-studio-about.svg"
+        }
+      ],
+      "views": 289,
+      "views14d": 204,
+      "copies": 34,
+      "copies14d": 88,
+      "createdAt": 1795614000102,
+      "verifiedAt": 1795614000102,
+      "isSeed": true
+    },
+    {
+      "id": "site_audionic",
+      "slug": "audionic-audio",
+      "domain": "audionic.audio",
+      "url": "https://audionic.audio",
+      "title": "Audionic — Reference Monitors",
+      "description": "Industrial hardware storefront showcasing studio monitors with precision technical specs.",
+      "designAnalysis": "Strict 4-column product grid on alabaster paper white. Uniform product photography and high-contrast ink buttons create immediate hardware authority without visual noise.",
+      "promptPreview": "Design an industrial audio e-commerce grid on crisp off-white with 4 equal product cards, technical spec lines, price in bold sans, and high-contrast solid black CTA buttons.",
+      "faviconUrl": "/api/preview/icon-audionic.svg",
+      "screenshotUrl": "/src/assets/images/site_commerce_audio_1796391175134.jpg",
+      "pageType": "E-commerce",
+      "category": "Search",
+      "style": "Swiss",
+      "industry": "Hardware",
+      "colors": [
+        "Alabaster",
+        "Monochrome"
+      ],
+      "stack": [
+        "Next.js",
+        "Tailwind"
+      ],
+      "country": "Denmark",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_audionic",
+      "verificationMethod": "meta",
+      "verificationStartedAt": 1795700400102,
+      "verificationLastCheckedAt": 1795700400102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Audionic — Home",
+          "description": "Primary showcase landing layout for audionic.audio.",
+          "screenshotUrl": "/src/assets/images/site_commerce_audio_1796391175134.jpg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Audionic — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/audionic-audio-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Audionic — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/audionic-audio-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Audionic — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/audionic-audio-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Audionic — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/audionic-audio-about.svg"
+        }
+      ],
+      "views": 345,
+      "views14d": 267,
+      "copies": 29,
+      "copies14d": 74,
+      "createdAt": 1795700400102,
+      "verifiedAt": 1795700400102,
+      "isSeed": true
+    },
+    {
+      "id": "site_dialogue",
+      "slug": "thedialogue-press",
+      "domain": "thedialogue.press",
+      "url": "https://thedialogue.press",
+      "title": "The Dialogue — Design & Culture",
+      "description": "Independent digital design publication with broadsheet typography and issue archives.",
+      "designAnalysis": "Modern newspaper hierarchy using bold condensed masthead rules and structured three-column article teasers. Monochrome geometric collage offsets the strict textual rhythm.",
+      "promptPreview": "Create an editorial magazine homepage with a bold top masthead rule, uppercase issue headline, geometric monochrome art slot, and 3 bordered article cards.",
+      "faviconUrl": "/api/preview/icon-dialogue.svg",
+      "screenshotUrl": "/src/assets/images/site_editorial_journal_1796391176047.jpg",
+      "pageType": "Blog",
+      "category": "Blog & editorial",
+      "style": "Editorial",
+      "industry": "Publishing",
+      "colors": [
+        "Alabaster",
+        "Monochrome"
+      ],
+      "stack": [
+        "Astro",
+        "Tailwind"
+      ],
+      "country": "United Kingdom",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_dialogue",
+      "verificationMethod": "file",
+      "verificationStartedAt": 1795786800102,
+      "verificationLastCheckedAt": 1795786800102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "The Dialogue — Home",
+          "description": "Primary showcase landing layout for thedialogue.press.",
+          "screenshotUrl": "/src/assets/images/site_editorial_journal_1796391176047.jpg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "The Dialogue — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/thedialogue-press-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "The Dialogue — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/thedialogue-press-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "The Dialogue — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/thedialogue-press-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "The Dialogue — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/thedialogue-press-about.svg"
+        }
+      ],
+      "views": 274,
+      "views14d": 196,
+      "copies": 22,
+      "copies14d": 61,
+      "createdAt": 1795786800102,
+      "verifiedAt": 1795786800102,
+      "isSeed": true
+    },
+    {
+      "id": "site_axon",
+      "slug": "axon-cloud",
+      "domain": "axon.cloud",
+      "url": "https://axon.cloud",
+      "title": "Axon — Unified API Infrastructure",
+      "description": "Developer platform landing page featuring live SDK code preview and edge metrics.",
+      "designAnalysis": "Pairs an authoritative dark slate canvas with a subtle teal primary CTA and an interactive-style SDK snippet window. Three-column capability strip sits cleanly below the fold.",
+      "promptPreview": "Build a dark developer API platform hero with left-aligned value proposition, teal CTA pill, right-side code terminal preview, and 3-column infrastructure grid.",
+      "faviconUrl": "/api/preview/icon-axon.svg",
+      "screenshotUrl": "/src/assets/images/site_devtools_docs_1796391176071.jpg",
+      "pageType": "Landing page",
+      "category": "OG images",
+      "style": "Dark mode",
+      "industry": "Developer Tools",
+      "colors": [
+        "Obsidian",
+        "Emerald"
+      ],
+      "stack": [
+        "Vite",
+        "React"
+      ],
+      "country": "India",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_axon",
+      "verificationMethod": "meta",
+      "verificationStartedAt": 1795959600102,
+      "verificationLastCheckedAt": 1795959600102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Axon — Home",
+          "description": "Primary showcase landing layout for axon.cloud.",
+          "screenshotUrl": "/src/assets/images/site_devtools_docs_1796391176071.jpg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Axon — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/axon-cloud-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Axon — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/axon-cloud-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Axon — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/axon-cloud-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Axon — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/axon-cloud-about.svg"
+        }
+      ],
+      "views": 119,
+      "views14d": 119,
+      "copies": 6,
+      "copies14d": 120,
+      "createdAt": 1795959600102,
+      "verifiedAt": 1795959600102,
+      "isSeed": true
+    },
+    {
+      "id": "site_meridian",
+      "slug": "meridian-ledger",
+      "domain": "meridian.ledger.app",
+      "url": "https://meridian.ledger.app",
+      "title": "Meridian — Automated Bookkeeping",
+      "description": "Minimalist accounting ledger interface with clean empty states and reconciliation rules.",
+      "designAnalysis": "Uses razor-sharp typographic contrast and generous cell padding in financial tables. Empty states guide first-time setup with a single focused import button.",
+      "promptPreview": "Design a clean financial ledger web app with tabular figures, muted status text, and structured empty states with 1px dashed containers.",
+      "faviconUrl": "/api/preview/icon-meridian.svg",
+      "screenshotUrl": "/api/preview/meridian-ledger.svg",
+      "pageType": "Dashboard",
+      "category": "Empty states",
+      "style": "Minimal",
+      "industry": "Fintech",
+      "colors": [
+        "Alabaster",
+        "Monochrome"
+      ],
+      "stack": [
+        "Next.js",
+        "Tailwind"
+      ],
+      "country": "Canada",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_meridian",
+      "verificationMethod": "meta",
+      "verificationStartedAt": 1796046000102,
+      "verificationLastCheckedAt": 1796046000102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Meridian — Home",
+          "description": "Primary showcase landing layout for meridian.ledger.app.",
+          "screenshotUrl": "/api/preview/meridian-ledger.svg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Meridian — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/meridian-ledger-app-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Meridian — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/meridian-ledger-app-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Meridian — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/meridian-ledger-app-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Meridian — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/meridian-ledger-app-about.svg"
+        }
+      ],
+      "views": 194,
+      "views14d": 145,
+      "copies": 19,
+      "copies14d": 47,
+      "createdAt": 1796046000102,
+      "verifiedAt": 1796046000102,
+      "isSeed": true
+    },
+    {
+      "id": "site_kinetix",
+      "slug": "kinetix-ai",
+      "domain": "kinetix-studio.vercel.app",
+      "url": "https://kinetix-studio.vercel.app",
+      "title": "Kinetix — Inference Pipeline",
+      "description": "Low-latency model routing control plane hosted on Vercel with dark command palette.",
+      "designAnalysis": "Command-first navigation with Cmd+K search bar and dense monospace routing tables. Subtle emerald indicator dots denote active regional endpoints.",
+      "promptPreview": "Create an AI model router control panel in dark mode with command-bar search, tabular latency metrics, and clean status rows.",
+      "faviconUrl": "/api/preview/icon-kinetix.svg",
+      "screenshotUrl": "/api/preview/kinetix-ai.svg",
+      "pageType": "Dashboard",
+      "category": "Search",
+      "style": "Dark mode",
+      "industry": "AI",
+      "colors": [
+        "Obsidian",
+        "Emerald"
+      ],
+      "stack": [
+        "Vite",
+        "React"
+      ],
+      "country": "Singapore",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_kinetix",
+      "verificationMethod": "file",
+      "verificationStartedAt": 1796132400102,
+      "verificationLastCheckedAt": 1796132400102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Kinetix — Home",
+          "description": "Primary showcase landing layout for kinetix-studio.vercel.app.",
+          "screenshotUrl": "/api/preview/kinetix-ai.svg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Kinetix — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/kinetix-studio-vercel-app-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Kinetix — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/kinetix-studio-vercel-app-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Kinetix — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/kinetix-studio-vercel-app-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Kinetix — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/kinetix-studio-vercel-app-about.svg"
+        }
+      ],
+      "views": 256,
+      "views14d": 211,
+      "copies": 38,
+      "copies14d": 95,
+      "createdAt": 1796132400102,
+      "verifiedAt": 1796132400102,
+      "isSeed": true
+    },
+    {
+      "id": "site_forma",
+      "slug": "forma-objects",
+      "domain": "formaobjects.netlify.app",
+      "url": "https://formaobjects.netlify.app",
+      "title": "Forma — Ceramic & Desk Objects",
+      "description": "Tactile industrial stationery and ceramic deskware storefront with editorial lookbook.",
+      "designAnalysis": "Blends Swiss grid discipline with warm stone product cards and unboxed metadata labels. Minimalist cart drawer stays unobtrusive.",
+      "promptPreview": "Design a minimalist ceramic desk objects storefront on warm stone canvas with clean product photography frames and unboxed specifications.",
+      "faviconUrl": "/api/preview/icon-forma.svg",
+      "screenshotUrl": "/api/preview/forma-objects.svg",
+      "pageType": "E-commerce",
+      "category": "Landing page",
+      "style": "Minimal",
+      "industry": "Hardware",
+      "colors": [
+        "Stone",
+        "Alabaster"
+      ],
+      "stack": [
+        "Astro",
+        "Tailwind"
+      ],
+      "country": "Japan",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_forma",
+      "verificationMethod": "meta",
+      "verificationStartedAt": 1796218800102,
+      "verificationLastCheckedAt": 1796218800102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Forma — Home",
+          "description": "Primary showcase landing layout for formaobjects.netlify.app.",
+          "screenshotUrl": "/api/preview/forma-objects.svg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Forma — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/formaobjects-netlify-app-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Forma — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/formaobjects-netlify-app-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Forma — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/formaobjects-netlify-app-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Forma — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/formaobjects-netlify-app-about.svg"
+        }
+      ],
+      "views": 178,
+      "views14d": 162,
+      "copies": 15,
+      "copies14d": 41,
+      "createdAt": 1796218800102,
+      "verifiedAt": 1796218800102,
+      "isSeed": true
+    },
+    {
+      "id": "site_norr",
+      "slug": "norr-type",
+      "domain": "norrtype.pages.dev",
+      "url": "https://norrtype.pages.dev",
+      "title": "Norr — Independent Type Foundry",
+      "description": "Interactive variable font specimen tester and licensing catalog built on Cloudflare Pages.",
+      "designAnalysis": "Puts glyph geometry front and center with live optical-size sliders and stark black-on-white specimen sheets.",
+      "promptPreview": "Build an independent type foundry website with interactive font size sliders, crisp monochrome specimen tables, and instant license selector.",
+      "faviconUrl": "/api/preview/icon-norr.svg",
+      "screenshotUrl": "/api/preview/norr-type.svg",
+      "pageType": "Portfolio",
+      "category": "Navigation",
+      "style": "Swiss",
+      "industry": "Publishing",
+      "colors": [
+        "Monochrome",
+        "Alabaster"
+      ],
+      "stack": [
+        "React",
+        "Tailwind"
+      ],
+      "country": "Sweden",
+      "ownerId": "seed_owner_1",
+      "ownerEmail": "VARKYRO.app@gmail.com",
+      "status": "verified",
+      "verificationCode": "vkr_seed_norr",
+      "verificationMethod": "file",
+      "verificationStartedAt": 1796262000102,
+      "verificationLastCheckedAt": 1796262000102,
+      "pagesLimit": 5,
+      "pagesUsed": 5,
+      "pages": [
+        {
+          "index": 1,
+          "path": "/",
+          "title": "Norr Type — Home",
+          "description": "Primary showcase landing layout for norrtype.pages.dev.",
+          "screenshotUrl": "/api/preview/norr-type.svg"
+        },
+        {
+          "index": 2,
+          "path": "/pricing",
+          "title": "Norr Type — Pricing",
+          "description": "Clean pricing tier comparison matrix and FAQ.",
+          "screenshotUrl": "/api/preview/norrtype-pages-dev-pricing.svg"
+        },
+        {
+          "index": 3,
+          "path": "/docs",
+          "title": "Norr Type — Documentation",
+          "description": "Structured developer guides and quick-start references.",
+          "screenshotUrl": "/api/preview/norrtype-pages-dev-docs.svg"
+        },
+        {
+          "index": 4,
+          "path": "/changelog",
+          "title": "Norr Type — Changelog",
+          "description": "Chronological release notes and product updates.",
+          "screenshotUrl": "/api/preview/norrtype-pages-dev-changelog.svg"
+        },
+        {
+          "index": 5,
+          "path": "/about",
+          "title": "Norr Type — Company",
+          "description": "Team overview, principles, and contact surface.",
+          "screenshotUrl": "/api/preview/norrtype-pages-dev-about.svg"
+        }
+      ],
+      "views": 215,
+      "views14d": 184,
+      "copies": 27,
+      "copies14d": 64,
+      "createdAt": 1796262000102,
+      "verifiedAt": 1796262000102,
+      "isSeed": true
+    }
+  ],
+  "transactions": [],
+  "sponsors": [
+    {
+      "id": "sp_rayforge",
+      "company": "Rayforge Cloud",
+      "website": "https://varkyro.com/",
+      "email": "VARKYRO.app@gmail.com",
+      "tagline": "Deploy edge previews & automated UI checks in 12s.",
+      "screenshotUrl": "/src/assets/images/site_devtools_docs_1796391176071.jpg",
+      "placement": "sidebar",
+      "startDate": "2026-11-01",
+      "endDate": "2027-02-28",
+      "status": "active",
+      "createdAt": 1795095600102
+    },
+    {
+      "id": "sp_vectorkit",
+      "company": "VectorKit UI",
+      "website": "https://varkyro.com/",
+      "email": "VARKYRO.app@gmail.com",
+      "tagline": "Production Tailwind & React primitives for design teams.",
+      "screenshotUrl": "/src/assets/images/site_fintech_landing_1796391174197.jpg",
+      "placement": "feed",
+      "startDate": "2026-11-15",
+      "endDate": "2027-03-15",
+      "status": "active",
+      "createdAt": 1795527600102
+    }
+  ],
+  "sponsorEnquiries": [],
+  "analyticsDaily": [
+    {
+      "date": "2026-11-21",
+      "visitors": 1180,
+      "pageviews": 3658,
+      "verifications": 4
+    },
+    {
+      "date": "2026-11-22",
+      "visitors": 1340,
+      "pageviews": 4154,
+      "verifications": 5
+    },
+    {
+      "date": "2026-11-23",
+      "visitors": 1290,
+      "pageviews": 3999,
+      "verifications": 6
+    },
+    {
+      "date": "2026-11-24",
+      "visitors": 1510,
+      "pageviews": 4681,
+      "verifications": 7
+    },
+    {
+      "date": "2026-11-25",
+      "visitors": 1680,
+      "pageviews": 5208,
+      "verifications": 8
+    },
+    {
+      "date": "2026-11-26",
+      "visitors": 1490,
+      "pageviews": 4619,
+      "verifications": 4
+    },
+    {
+      "date": "2026-11-27",
+      "visitors": 1820,
+      "pageviews": 5642,
+      "verifications": 5
+    },
+    {
+      "date": "2026-11-28",
+      "visitors": 1940,
+      "pageviews": 6014,
+      "verifications": 6
+    },
+    {
+      "date": "2026-11-29",
+      "visitors": 2110,
+      "pageviews": 6541,
+      "verifications": 7
+    },
+    {
+      "date": "2026-11-30",
+      "visitors": 2040,
+      "pageviews": 6324,
+      "verifications": 8
+    },
+    {
+      "date": "2026-12-01",
+      "visitors": 2290,
+      "pageviews": 7099,
+      "verifications": 4
+    },
+    {
+      "date": "2026-12-02",
+      "visitors": 2410,
+      "pageviews": 7471,
+      "verifications": 5
+    },
+    {
+      "date": "2026-12-03",
+      "visitors": 2380,
+      "pageviews": 7378,
+      "verifications": 6
+    },
+    {
+      "date": "2026-12-04",
+      "visitors": 2640,
+      "pageviews": 8184,
+      "verifications": 7
+    }
+  ],
+  "totalVisitors24h": 2640
+}

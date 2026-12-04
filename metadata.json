@@ -1,0 +1,6 @@
+{
+  "name": "varkyro",
+  "description": "Showcase your live website on varkyro. Verify ownership, get listed in the curated gallery with 5 free pages, and scale with transparent wallet pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

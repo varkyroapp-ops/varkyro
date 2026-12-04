@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>varkyro — Showcase your site, ready to share</title>
+    <meta name="description" content="Submit your live website, verify domain ownership, and showcase your pages in the curated varkyro design gallery with 5 free pages." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://varkyro.online/" />
+    <meta property="og:site_name" content="varkyro" />
+    <meta property="og:title" content="varkyro — Showcase your site, ready to share" />
+    <meta property="og:description" content="Submit your live website, verify domain ownership, and showcase your pages in the curated varkyro design gallery with 5 free pages." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://varkyro.online/" />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@VARKYRO" />
+    <meta name="twitter:title" content="varkyro — Showcase your site, ready to share" />
+    <meta name="twitter:description" content="Submit your live website, verify domain ownership, and showcase your pages in the curated varkyro design gallery with 5 free pages." />
+    <meta name="twitter:image" content="/og-image.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('varkyro-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "varkyro",
+        "url": "https://varkyro.online",
+        "description": "Curated gallery where website owners submit live sites, verify ownership, and share verified design showcases.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://varkyro.online/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-white text-neutral-950 dark:bg-[#0B0C0F] dark:text-neutral-100 antialiased selection:bg-emerald-500/20 selection:text-emerald-700 dark:selection:text-emerald-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
